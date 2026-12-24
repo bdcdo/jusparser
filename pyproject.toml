@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jusparser"
+version = "0.1.0"
+description = "Lê, por regra e sem LLM, o que decidem as sentenças coletadas com o juscraper"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Bruno da Cunha de Oliveira" }]
+dependencies = ["pandas>=2.0"]
+
+[project.urls]
+Homepage = "https://github.com/bdcdo/jusparser"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

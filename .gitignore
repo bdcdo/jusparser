@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+# Dados coletados nunca vão para o repositório: as sentenças trazem nomes de partes.
+*.parquet
+*.csv
+*.xlsx
+dados/
